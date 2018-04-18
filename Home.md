@@ -14,12 +14,12 @@ Welcome to the open-data-api wiki!
 4) json을 생성하고 확인 할수 있는 페이지 개발하여 CRUD가 가능하게 만듬(처음버전에서는 추가만되게 하고 수정/삭제는 json 파일에서 직접함)
 5) json에서 key값으로 service key와 path와 parameter 등의 정보를 가져옴
 예제)
-```
+```json
 {
   "국토부실거래가": {
     "host": "http://abcd.com/abcd",
     "service_key": "abcd1234",
-    "item": {
+    "services": {
       "아파트매매": {
         "path": "/efg",
         "format": "xml",
