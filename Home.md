@@ -19,7 +19,7 @@ Welcome to the open-data-api wiki!
   "국토부실거래가": {
     "host": "http://abcd.com/abcd",
     "service_key": "abcd1234",
-    "api": {
+    "item": {
       "아파트매매": {
         "path": "/efg",
         "format": "xml",
